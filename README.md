@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=knzexe&color=453269&style=for-the-badge" />
+  <img src="https://komarev.com/ghpvc/?username=kanizadev&color=453269&style=for-the-badge" />
   <h3 align="justify">Hi, I’m Kaniza — a mobile app & web developer and graphic designer. I love Figma, Photoshop, Illustrator, and staying organized with Notion.</h3>
   <img src="https://raw.githubusercontent.com/knzexe/knzexe/refs/heads/main/assets/div%20(2).png">
 </p>
