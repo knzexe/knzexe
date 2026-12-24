@@ -33,7 +33,7 @@
   <img src="https://readme-stats-fork-mauve.vercel.app/api/top-langs/?username=knzexe&layout=compact&title_color=cdbdd7&text_color=cdbdd7&border_radius=0.1&border_color=cdbdd7&bg_color=DEG,453269,8965b1,9a79af" width="50%">
   <img src="https://raw.githubusercontent.com/knzexe/knzexe/refs/heads/main/assets/div%20(2).png">
 </p>
-
+<!--
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=transparent&height=30&text=Let’s%20Be%20Friends!&fontSize=28&fontColor=8965b1" />
   <img src="https://raw.githubusercontent.com/knzexe/knzexe/refs/heads/main/assets/div%20(3).png">
@@ -42,7 +42,7 @@
   <a href="https://discord.com/users/948224120716402708"><img src="https://img.shields.io/badge/Discord-9a79af?style=for-the-badge&logo=discord&logoColor=white" /></a></br>
   <img src="https://raw.githubusercontent.com/knzexe/knzexe/refs/heads/main/assets/div%20(2).png">
 </p>
-
+-->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=transparent&height=55&text=Thanks%20for%20visiting!%20Have%20a%20nice%20day!&fontSize=50&fontColor=8965b1&fontAlignY=45" />
   <img src="https://raw.githubusercontent.com/knzexe/knzexe/refs/heads/main/assets/footer.png" />
